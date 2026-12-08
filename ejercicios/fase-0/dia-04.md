@@ -1,8 +1,8 @@
 # Hoja de respuestas — Día 4
 
-**Nombre:** Luis
-**Fecha:** __________
-**Tiempo real que me tomó:** ______ min
+**Nombre:** Helyeser
+**Fecha:** __8/12/2026________
+**Tiempo real que me tomó:** _35 min
 
 > Complétala en este archivo. Cuando termines, dime **"listo, día 4"**.
 
@@ -13,19 +13,19 @@
 **A1. Corrige la línea 4.** Pega la línea corregida y su salida:
 
 ```js
-(la línea corregida)
+console.log(2026-1992)
 ```
 
 Salida:
 
 ```
-(salida)
+34
 ```
 
 **A2. C2 en un solo comando.** Pega el comando único que va de `clases\00-fase-0` a `ejercicios\fase-0`:
 
 ```
-(comando)
+cd ..\..\ejercicios\fase-0
 ```
 
 ---
@@ -35,13 +35,25 @@ Salida:
 **B1.** Pega lo que ejecutaste de `git config`:
 
 ```
-(tus comandos)
+git config --global user.name "Helyeser Reinaldo Lorca Garcia"
+git config --global user.email "lhelyeser@gmail.com"
 ```
 
 **B2.** ¿Qué te mostró `git status` antes de `git add .`?
 
 ```
-(salida)
+On branch master
+
+No commits yet
+Untracked files:
+  (use "git add <file>..." to include in what will be comm
+        CONTEXTO.md
+        PROGRESO.md
+        clases/
+        ejercicios/
+        practicas/
+
+nothing added to commit but untracked files present (use "
 ```
 
 **B3.** Pega tu primer `git log --oneline`:

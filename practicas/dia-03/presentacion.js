@@ -2,6 +2,6 @@ console.log("-------------------------------------------------------------------
 console.log("Helyeser Reinaldo Lorca Garica")
 console.log("me dedico a ser Analista de Conducotres en Ridery")
 console.log("Aprendo a programar con Deepseek")
-console.log(2026-1992-34)
+console.log(2026-1992)
 console.log("Espero esta ves poder aprender mas y conseguir vivir de esto porque tengo mas de " + (2026-1992) + " años y no quiero seguir perdiendo el tiempo en cosas que no me gustan")
 console.log("---------------------------------------------------------------------------------------------------------------------------------------------------------------------------") 
