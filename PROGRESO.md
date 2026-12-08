@@ -6,9 +6,9 @@
 **Inicio del plan:** 2026-11-29
 **Inicio real del sprint:** 2026-12-05
 **Modalidad:** 1 h/día de lunes a viernes · sábado y domingo opcionales
-**Racha actual:** 1 día (07/12)
+**Racha actual:** 2 días (08/12)
 **Sprint:** 21 días — 3 completados
-**Última clase:** Día 3 🟢
+**Última clase:** Día 4 🟡 (falta el `git push`)
 
 ---
 
@@ -20,8 +20,8 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 |---|---|---|---|---|---|
 | 1 | 📘 | Qué es programar + primera línea | 🟢 | 35 | Jefe aprobado |
 | 2 | 📘 | La terminal | 🟢 | 10 | C2 cerrado en el Día 3 |
-| 3 | 📘 | VS Code y `hola.js` | 🟢 | 40 | Línea 4 = 0, corregir en Día 4 |
-| 4 | 📘 | Git y GitHub | ⬜ | | |
+| 3 | 📘 | VS Code y `hola.js` | 🟢 | 40 | Línea 4 corregida en el Día 4 |
+| 4 | 📘 | Git y GitHub | 🟡 | 35 | 2º commit local, falta push |
 | 5 | 🏗️ | Reto: calculadora de propinas | ⬜ | | |
 | 6 | 📘 | Variables | ⬜ | | |
 | 7 | 🔁 | Repaso + planificar | ⬜ | | |
@@ -40,7 +40,7 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 20 | 🏗️ | Calculadora + README | ⬜ | | |
 | 21 | 🧪 | Examen de 21 días | ⬜ | | |
 
-**Progreso del sprint:** `███░░░░░░░░░░░░░░░░░░` 3/21
+**Progreso del sprint:** `████░░░░░░░░░░░░░░░░░` 4/21
 
 ### Reglas del sprint
 - **Falta un día:** no se recupera con doble dosis. Se retoma al día siguiente y sigues contando.
@@ -64,7 +64,7 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 6 | Python backend | 16 | ⬜ pendiente | ⬜ |
 | 7 | Nivel pro | 14 | ⬜ pendiente | ⬜ |
 
-**Contadores:** 3/120 clases · 3/700 ejercicios · 0/12 proyectos · 0/8 sellos
+**Contadores:** 4/120 clases · 4/700 ejercicios · 0/12 proyectos · 0/8 sellos
 
 ---
 
@@ -91,7 +91,8 @@ Firma: ______________________  Fecha: __________
 | 1 | 05/12 | Acerté `"2" + 3` pero con la razón equivocada | El `+` cambia de trabajo cuando hay texto (coerción) | Lo expliqué con mis palabras | ✅ |
 | 2 | 05/12 | Confundí `/` con `%` | JS solo tiene decimales; `%` es el residuo | Analogía de repartir caramelos | ✅ |
 | 3 | 05/12 | C2: escribí comandos sin ejecutarlos | Prisa; no probé en la terminal | `cd ..\..\ejercicios\fase-0` | ✅ |
-| 4 | 07/12 | La línea 4 imprime `0` en vez de mi edad | Escribí `2026-1992-34` (resté la edad dos veces) | Pendiente: corregir en el Día 4 | ⬜ |
+| 4 | 07/12 | La línea 4 imprime `0` en vez de mi edad | Escribí `2026-1992-34` (resté la edad dos veces) | La corregí a `2026-1992` | ✅ |
+| 5 | 08/12 | `git push`: src refspec main does not match any | Mi rama se llamaba `master`, no `main` | `git branch -M main` | ✅ |
 
 **Los 3 errores que más me han costado:**
 1.
@@ -106,7 +107,8 @@ Firma: ______________________  Fecha: __________
 |---|---|---|---|---|---|---|
 | 1 | 05/12 | 1 | Predicciones + primeras líneas | 🔥💪 | 🟢 Aprobado | 9/9* |
 | 2 | 05/12 | 2 | Terminal: comandos + rutas | 💪 | 🟢 Aprobado | 9/9 |
-| 3 | 07/12 | 3 | Primer archivo + tarjeta de presentación | 💪👹 | 🟢 Aprobado (línea 4 a corregir) | 8/9 |
+| 3 | 07/12 | 3 | Primer archivo + tarjeta de presentación | 💪👹 | 🟢 Aprobado | 9/9 |
+| 4 | 08/12 | 4 | Git: commit + push + repo público | 👹 | 🟡 Falta push del 2º commit | 8/9 |
 
 \* "No se rompe" no aplica todavía: no hay entradas del usuario que validar. Ese criterio empieza a contar desde el Día 5.
 
@@ -136,7 +138,7 @@ Firma: ______________________  Fecha: __________
 
 ## Próxima sesión
 
-**Día 4 — Git y GitHub**
-📄 `clases/00-fase-0/dia-04.md`
-✍️ `ejercicios/fase-0/dia-04.md`
-Arranca corrigiendo la línea 4 del `presentacion.js` (el `0`).
+**Día 5 — Reto: calculadora de propinas** (cierre de Fase 0)
+📄 `clases/00-fase-0/dia-05.md`
+✍️ `ejercicios/fase-0/dia-05.md`
+Primero: `git push` para subir el 2º commit.

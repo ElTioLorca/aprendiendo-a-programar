@@ -59,12 +59,12 @@ nothing added to commit but untracked files present (use "
 **B3.** Pega tu primer `git log --oneline`:
 
 ```
-(salida)
+0890a02 (HEAD -> main, origin/main) dia-03: hola.js y presentacion.js
 ```
 
 ¿Qué es esa cadena de números y letras al lado del mensaje? (si no sabes, no lo busques: dime qué crees tú)
 
-______________________
+______Pienso que es ID unico para saber el movmiento realizado________________
 
 ---
 
@@ -78,12 +78,15 @@ ______________________
 4. Pega aquí la **URL de tu repositorio**:
 
 ```
-https://github.com/__________
+https://github.com/ElTioLorca/aprendiendo-a-programar
 ```
 
 **Pregunta del jefe:** al hacer el segundo commit, ¿qué diferencia había entre `git status` antes de `git add` y después? Explícalo en una línea:
 
-______________________
+________no aparece nada solo un info Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean______________
 
 ---
 
@@ -91,17 +94,17 @@ ______________________
 
 **D1.** ¿Qué fue lo más confuso de Git/GitHub?
 
-______________________
+________Los comandos, sol algo confuso crees que deba anotarlo______________
 
 **D2.** ¿Entendiste la diferencia entre Git y GitHub? Dilo con tus palabras:
 
-______________________
+_______Si git se encarga como servidor en guardar toda la memoria pasada, y github es la herramienta para enviar esas fotos y recuerdos_______________
 
 **D3.** ¿Qué quedó que **no** entendiste?
 
-______________________
+_______un poco en los commit y lo de main un poco de todo_______________
 
-**D4.** Minutos reales: ______ min
+**D4.** Minutos reales: __35____ min
 
 ---
 
