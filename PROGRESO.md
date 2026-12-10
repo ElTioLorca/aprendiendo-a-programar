@@ -6,9 +6,9 @@
 **Inicio del plan:** 2026-11-29
 **Inicio real del sprint:** 2026-12-05
 **Modalidad:** 1 h/día de lunes a viernes · sábado y domingo opcionales
-**Racha actual:** 2 días (08/12)
+**Racha actual:** 3 días (09/12)
 **Sprint:** 21 días — 3 completados
-**Última clase:** Día 4 🟡 (falta el `git push`)
+**Última clase:** Día 5 🟢 — Fase 0 completa
 
 ---
 
@@ -21,8 +21,8 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 1 | 📘 | Qué es programar + primera línea | 🟢 | 35 | Jefe aprobado |
 | 2 | 📘 | La terminal | 🟢 | 10 | C2 cerrado en el Día 3 |
 | 3 | 📘 | VS Code y `hola.js` | 🟢 | 40 | Línea 4 corregida en el Día 4 |
-| 4 | 📘 | Git y GitHub | 🟡 | 35 | 2º commit local, falta push |
-| 5 | 🏗️ | Reto: calculadora de propinas | ⬜ | | |
+| 4 | 📘 | Git y GitHub | 🟢 | 35 | Repo público con 3 commits |
+| 5 | 🏗️ | Reto: calculadora de propinas | 🟢 | 20 | Cierre de Fase 0 |
 | 6 | 📘 | Variables | ⬜ | | |
 | 7 | 🔁 | Repaso + planificar | ⬜ | | |
 | 8 | 📘 | Tipos y `typeof` | ⬜ | | |
@@ -40,7 +40,7 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 20 | 🏗️ | Calculadora + README | ⬜ | | |
 | 21 | 🧪 | Examen de 21 días | ⬜ | | |
 
-**Progreso del sprint:** `████░░░░░░░░░░░░░░░░░` 4/21
+**Progreso del sprint:** `█████░░░░░░░░░░░░░░░░` 5/21
 
 ### Reglas del sprint
 - **Falta un día:** no se recupera con doble dosis. Se retoma al día siguiente y sigues contando.
@@ -55,8 +55,8 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 
 | Fase | Tema | Clases | Estado | Sello |
 |---|---|---|---|---|
-| 0 | El taller | 4 | 🔵 en curso | ⬜ |
-| 1 | JavaScript | 24 | ⬜ pendiente | ⬜ |
+| 0 | El taller | 4 | 🟢 completa | 🏅 |
+| 1 | JavaScript | 24 | 🔵 en curso | ⬜ |
 | 2 | La web (HTML/CSS/DOM) | 16 | ⬜ pendiente | ⬜ |
 | 3 | Apps Script | 8 | ⬜ pendiente | ⬜ |
 | 4 | Backend con Node | 20 | ⬜ pendiente | ⬜ |
@@ -64,7 +64,7 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 6 | Python backend | 16 | ⬜ pendiente | ⬜ |
 | 7 | Nivel pro | 14 | ⬜ pendiente | ⬜ |
 
-**Contadores:** 4/120 clases · 4/700 ejercicios · 0/12 proyectos · 0/8 sellos
+**Contadores:** 5/120 clases · 5/700 ejercicios · 1/12 proyectos · 1/8 sellos
 
 ---
 
@@ -108,7 +108,8 @@ Firma: ______________________  Fecha: __________
 | 1 | 05/12 | 1 | Predicciones + primeras líneas | 🔥💪 | 🟢 Aprobado | 9/9* |
 | 2 | 05/12 | 2 | Terminal: comandos + rutas | 💪 | 🟢 Aprobado | 9/9 |
 | 3 | 07/12 | 3 | Primer archivo + tarjeta de presentación | 💪👹 | 🟢 Aprobado | 9/9 |
-| 4 | 08/12 | 4 | Git: commit + push + repo público | 👹 | 🟡 Falta push del 2º commit | 8/9 |
+| 4 | 08/12 | 4 | Git: commit + push + repo público | 👹 | 🟢 Aprobado | 9/9 |
+| 5 | 09/12 | 5 | Calculadora de propinas | 🏗️ | 🟢 Aprobado | 9/9 |
 
 \* "No se rompe" no aplica todavía: no hay entradas del usuario que validar. Ese criterio empieza a contar desde el Día 5.
 
@@ -120,7 +121,7 @@ Firma: ______________________  Fecha: __________
 
 | Sello | Fase | Fecha | Qué demostré |
 |---|---|---|---|
-| | | | |
+| 🏅 El taller | 0 | 08/12 | Terminal, archivos, Node, Git y GitHub |
 
 ---
 
@@ -132,13 +133,13 @@ Firma: ______________________  Fecha: __________
 - [x] Qué es una ruta relativa (`..` y `.`)
 - [ ] Qué es una variable
 - [ ] Qué es una función
-- [ ] Qué es un commit
+- [x] Qué es un commit
 
 ---
 
 ## Próxima sesión
 
-**Día 5 — Reto: calculadora de propinas** (cierre de Fase 0)
-📄 `clases/00-fase-0/dia-05.md`
-✍️ `ejercicios/fase-0/dia-05.md`
-Primero: `git push` para subir el 2º commit.
+**Día 6 — Variables** (arranca Fase 1)
+📄 `clases/00-fase-0/dia-06.md`
+✍️ `ejercicios/fase-0/dia-06.md`
+Primero: commit de los typos de `presentacion.js`.
