@@ -1,5 +1,5 @@
 const nombre = "Helyeser Reinaldo Lorca Garcia";
-const edad = (2026-1992);
+let edad = (2026-1992);
 const profesion = "Analista";
 const ciudad = "Venezuela";
 const sueldo = 440;

@@ -1,3 +1,7 @@
-console.log("Cuenta: 80")
-console.log("Propina: 15%")
-console.log("Total: " + (80 + (80 * 0.15)))
+const cuenta = 120
+const propina = 0.20
+const total = cuenta + (cuenta * propina)
+
+console.log("Cuenta: " + cuenta)
+console.log("Propina: " + (propina * 100) + "%")
+console.log("Total: " + total)

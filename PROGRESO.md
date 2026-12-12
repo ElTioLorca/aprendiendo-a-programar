@@ -6,9 +6,9 @@
 **Inicio del plan:** 2026-11-29
 **Inicio real del sprint:** 2026-12-05
 **Modalidad:** 1 h/día de lunes a viernes · sábado y domingo opcionales
-**Racha actual:** 3 días (09/12)
+**Racha actual:** 4 días (10/12)
 **Sprint:** 21 días — 3 completados
-**Última clase:** Día 5 🟢 — Fase 0 completa
+**Última clase:** Día 6 🟡 (B3 y perfil pendientes)
 
 ---
 
@@ -23,7 +23,7 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 3 | 📘 | VS Code y `hola.js` | 🟢 | 40 | Línea 4 corregida en el Día 4 |
 | 4 | 📘 | Git y GitHub | 🟢 | 35 | Repo público con 3 commits |
 | 5 | 🏗️ | Reto: calculadora de propinas | 🟢 | 20 | Cierre de Fase 0 |
-| 6 | 📘 | Variables | ⬜ | | |
+| 6 | 📘 | Variables | 🟡 | 30 | B3 (let) pendiente; perfil sin commit |
 | 7 | 🔁 | Repaso + planificar | ⬜ | | |
 | 8 | 📘 | Tipos y `typeof` | ⬜ | | |
 | 9 | 📘 | Operadores y `===` | ⬜ | | |
@@ -40,7 +40,7 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 20 | 🏗️ | Calculadora + README | ⬜ | | |
 | 21 | 🧪 | Examen de 21 días | ⬜ | | |
 
-**Progreso del sprint:** `█████░░░░░░░░░░░░░░░░` 5/21
+**Progreso del sprint:** `██████░░░░░░░░░░░░░░░` 6/21
 
 ### Reglas del sprint
 - **Falta un día:** no se recupera con doble dosis. Se retoma al día siguiente y sigues contando.
@@ -64,7 +64,7 @@ Marca cada día al terminar. **Leyenda:** ⬜ pendiente · 🟢 hecho (≥1 h) �
 | 6 | Python backend | 16 | ⬜ pendiente | ⬜ |
 | 7 | Nivel pro | 14 | ⬜ pendiente | ⬜ |
 
-**Contadores:** 5/120 clases · 5/700 ejercicios · 1/12 proyectos · 1/8 sellos
+**Contadores:** 6/120 clases · 6/700 ejercicios · 1/12 proyectos · 1/8 sellos
 
 ---
 
@@ -110,6 +110,7 @@ Firma: ______________________  Fecha: __________
 | 3 | 07/12 | 3 | Primer archivo + tarjeta de presentación | 💪👹 | 🟢 Aprobado | 9/9 |
 | 4 | 08/12 | 4 | Git: commit + push + repo público | 👹 | 🟢 Aprobado | 9/9 |
 | 5 | 09/12 | 5 | Calculadora de propinas | 🏗️ | 🟢 Aprobado | 9/9 |
+| 6 | 10/12 | 6 | Variables: let/const + perfil | 👹 | 🟡 B3 sin reasignar, perfil sin commit | 8/9 |
 
 \* "No se rompe" no aplica todavía: no hay entradas del usuario que validar. Ese criterio empieza a contar desde el Día 5.
 
@@ -139,7 +140,7 @@ Firma: ______________________  Fecha: __________
 
 ## Próxima sesión
 
-**Día 6 — Variables** (arranca Fase 1)
-📄 `clases/00-fase-0/dia-06.md`
-✍️ `ejercicios/fase-0/dia-06.md`
-Primero: commit de los typos de `presentacion.js`.
+**Día 7 — Repaso y planificación**
+📄 `clases/00-fase-0/dia-07.md`
+✍️ `ejercicios/fase-0/dia-07.md`
+Cierra: B3 con `let`, `propina.js` limpio, commit de `perfil.js`.

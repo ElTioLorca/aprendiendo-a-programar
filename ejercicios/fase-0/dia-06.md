@@ -11,24 +11,35 @@
 **A1.** Haz el commit de los typos y pega `git log --oneline`:
 
 ```
-(salida)
+10ff933 (HEAD -> main, origin/main) corrijo typos de presentacion
+cf7b886 Dia 5
+3d4529a Antes de Dia 5
+186b596 Modificacion de Linea 4
+0890a02 dia-03: hola.js y presentacion.js
 ```
 
 **A2.** Reescribe `propina.js` **con variables** y pega el código:
 
 ```js
-(tu código)
+const cuenta = 80;
+const propina = 0.20;
+const total = cuenta + (cuenta * propina);
+
+
+console.log("Cuenta: " + cuenta)
+console.log("Propina: " + (propina * 100) + "%")
+console.log("Total: " + total)
 ```
 
 **A3.** Ahora cambia la cuenta a `120` y pega solo la línea que editaste:
 
 ```
-(la línea)
+const cuenta = 120;
 ```
 
 ¿Cuántas líneas tuviste que editar esta vez? (la respuesta debería ser 1)
 
-______________________
+________una sola ______________
 
 ---
 
@@ -37,19 +48,27 @@ ______________________
 **B1.** Crea `const nombre` con tu nombre y usa `console.log(nombre)`:
 
 ```js
-(tu código)
+const nombre = "Helyeser Reinaldo Lorca Garcia";
+console.log("Nombre: " + nombre)
 ```
 
 **B2.** `const precio = 120` y `const descuento = 20`. Calcula el precio final y muéstralo:
 
 ```js
-(tu código)
+const precio = 120;
+const descuento = 20;
+const precioFinal = precio - precio * (descuento / 100);
+
+console.log("Precio: " + precio)
+console.log("Descuento: " + descuento + "%")
+console.log("Precio Final: " + precioFinal)
 ```
 
 **B3.** `let contador = 0`, súmale 1, y muéstralo. Escribe las DOS líneas:
 
 ```js
-(tu código)
+const contador = 0;
+console.log("Contador: " + (contador + 1))
 ```
 
 **B4.** Sin ejecutar: ¿qué pasa con esto?
@@ -59,9 +78,9 @@ const ciudad = "Valencia"
 ciudad = "Caracas"
 ```
 
-Mi predicción: ______________________
+Mi predicción: ________Error______________
 
-¿Por qué? ______________________
+¿Por qué? ________Porque estas intentando modificar una variable const y dicha variable se modifican ______________
 
 **B5.** De estos dos, ¿cuál es mejor nombre y por qué?
 
@@ -70,7 +89,7 @@ const a = 30
 const edad = 30
 ```
 
-______________________
+_______Const Edad = es mas facil de leeer y entender en el codigo_______________
 
 ---
 
@@ -87,18 +106,39 @@ Crea `practicas/dia-06/perfil.js`. Es tu perfil, pero **todo** debe salir de var
 **Tu código:**
 
 ```js
-(tu código)
+const nombre = "Helyeser Reinaldo Lorca Garcia";
+let edad = (2026-1992);
+const profesion = "Analista";
+const ciudad = "Caracas";
+const sueldo = 440;
+const gastos = 200;
+const ahorro = sueldo - gastos;
+
+console.log("Nombre: " + nombre);
+console.log("Edad: " + edad);
+console.log("Profesion: " + profesion);
+console.log("Ciudad: " + ciudad);
+console.log("Sueldo: " + sueldo);
+console.log("Gastos: " + gastos);
+console.log("Ahorro: " + ahorro);
+
 ```
 
 **La salida real:**
 
 ```
-(salida)
+Nombre: Helyeser Reinaldo Lorca Garcia
+Edad: 34
+Profesion: Analista
+Ciudad: Caracas
+Sueldo: 440
+Gastos: 200
+Ahorro: 240
 ```
 
 **La prueba final:** cambia tu `ciudad` a otra. Confirma aquí que solo tocaste **una línea**:
 
-______________________
+__________Si solo cambie la constante Ciudad____________
 
 ---
 
@@ -106,13 +146,13 @@ ______________________
 
 **D1.** ¿Qué se sintió cambiar un solo número y que todo se actualizara solo?
 
-______________________
+__________Realizado, todo mas rapdio____________
 
 **D2.** ¿`let` y `const`: cuál usarías para tu edad, y por qué?
 
-______________________
+_______Let porque cambia cada año_______________
 
-**D3.** Minutos reales: ______ min
+**D3.** Minutos reales: ___30___ min
 
 ---
 
